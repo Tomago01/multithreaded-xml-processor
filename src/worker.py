@@ -2,10 +2,10 @@ import time
 import threading
 import json
 from pathlib import Path
-from config import PROCESSING_DIR, DONE_DIR
-from utils import setup_logging
-from file_lock import FileLockManager
-from processors import get_processor
+from .config import PROCESSING_DIR, DONE_DIR
+from .utils import setup_logging
+from .file_lock import FileLockManager
+from .processors import get_processor
 
 logger = setup_logging()
 

@@ -1,13 +1,13 @@
 import time
 import signal
 import sys
-from utils import setup_logging
-from task_queue import TaskQueue
-from file_lock import FileLockManager
-from watcher import FileWatcher
-from worker import Worker
-from archiver import Archiver
-from config import PROCESSING_DELAY
+from .utils import setup_logging
+from .task_queue import TaskQueue
+from .file_lock import FileLockManager
+from .watcher import FileWatcher
+from .worker import Worker
+from .archiver import Archiver
+from .config import PROCESSING_DELAY
 
 logger = setup_logging()
 

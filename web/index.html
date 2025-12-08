@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XML to JSON Processor</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📄 XML to JSON Processor</h1>
+      <p class="subtitle">Nahrajte XML soubory a získejte JSON výstupy</p>
+    </header>
+
+    <!-- Upload section -->
+    <section class="upload-section">
+      <div class="upload-area" id="dropArea">
+        <input type="file" id="xmlFiles" name="files" accept=".xml" multiple hidden>
+        <div class="upload-label" id="uploadLabel">
+          <div class="upload-icon">📤</div>
+          <h3>Klikněte pro výběr XML souborů</h3>
+          <p>Nebo přetáhněte soubory sem</p>
+          <p class="hint">Podporovaný formát: .xml</p>
+        </div>
+      </div>
+
+      <div id="fileList" class="file-list">
+        <!-- Selected files will appear here -->
+      </div>
+
+      <div class="actions">
+        <button type="button" id="uploadBtn" class="btn upload-btn" disabled>
+          Nahrát soubory
+        </button>
+      </div>
+    </section>
+
+    <!-- Status -->
+    <div id="status" class="status">
+      <span class="status-icon">⏳</span>
+      <span class="status-text">Připraveno k nahrání</span>
+    </div>
+
+    <!-- Results -->
+    <section class="results">
+      <div class="results-header">
+        <h2>📦 Zpracované JSON soubory</h2>
+        <div class="results-actions">
+          <button type="button" id="selectAllBtn" class="btn select-btn" disabled>
+            Vybrat vše
+          </button>
+          <button type="button" id="downloadAllBtn" class="btn download-all-btn" disabled>
+            Stáhnout vše (ZIP)
+          </button>
+        </div>
+      </div>
+      
+      <div id="resultsList" class="results-list">
+        <div class="empty-state">
+          <p>Zatím žádné zpracované soubory.</p>
+          <p>Začněte nahráním XML souborů.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

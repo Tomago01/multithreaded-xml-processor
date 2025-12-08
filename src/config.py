@@ -1,4 +1,4 @@
-# src/config.py
+
 import os
 from pathlib import Path
 
@@ -13,7 +13,7 @@ ARCHIVE_DIR = DATA_DIR / "archive"
 for directory in [INCOMING_DIR, PROCESSING_DIR, DONE_DIR, ARCHIVE_DIR]:
     directory.mkdir(parents=True, exist_ok=True)
 
-# JEN XML!
+
 PROCESSING_DELAY = 1.0
 FILE_PATTERNS = ["*.xml"]
 NUM_WORKERS = 3

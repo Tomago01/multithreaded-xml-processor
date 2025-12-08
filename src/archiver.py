@@ -1,9 +1,9 @@
 import time
 import threading
 from pathlib import Path
-from config import PROCESSING_DIR, ARCHIVE_DIR
-from utils import setup_logging, safe_move
-from file_lock import FileLockManager
+from .config import PROCESSING_DIR, ARCHIVE_DIR
+from .utils import setup_logging, safe_move
+from .file_lock import FileLockManager
 
 logger = setup_logging()
 

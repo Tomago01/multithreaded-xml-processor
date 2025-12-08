@@ -1,7 +1,7 @@
 import threading
 import queue
 import time
-from utils import setup_logging
+from .utils import setup_logging
 
 logger = setup_logging()
 

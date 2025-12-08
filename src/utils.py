@@ -1,6 +1,6 @@
 import logging
-from config import BASE_DIR
-
+from .config import BASE_DIR
+import shutil
 def setup_logging():
     """Nastavení logování"""
     log_file = BASE_DIR / "processing_server.log"
@@ -18,7 +18,7 @@ def setup_logging():
 
 def safe_move(src, dst):
     """Bezpečné přesunutí souboru"""
-    import shutil
+
     try:
         shutil.move(str(src), str(dst))
         return True

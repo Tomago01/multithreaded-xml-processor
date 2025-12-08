@@ -1,7 +1,7 @@
-# src/processors.py
+
 import xml.etree.ElementTree as ET
 from datetime import datetime
-from utils import setup_logging
+from .utils import setup_logging
 
 logger = setup_logging()
 
@@ -12,6 +12,7 @@ class XMLProcessor:
         try:
             if content.startswith('\ufeff'):
                 content = content[1:]
+
                 
             root = ET.fromstring(content)
             xml_dict = XMLProcessor._xml_to_dict(root)
